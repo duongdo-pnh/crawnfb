@@ -1,0 +1,39 @@
+{
+  "name": "fb-content-miner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Service cào Reels/video viral Facebook + kho data lake (Giai đoạn 1).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "api": "node src/index.js",
+    "api:dev": "node --watch src/index.js",
+    "dev:up": "node scripts/dev-up.js",
+    "worker": "node src/workers/index.js",
+    "worker:dev": "node --watch src/workers/index.js",
+    "p0": "node scripts/p0-prove-pipeline.js",
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.620.0",
+    "bullmq": "^5.12.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1",
+    "mongoose": "^8.5.0",
+    "nanoid": "^5.0.7",
+    "pino": "^9.3.0",
+    "pino-pretty": "^11.2.0",
+    "playwright": "^1.61.1",
+    "undici": "^6.19.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "eslint": "^9.7.0",
+    "mongodb-memory-server": "^11.2.0",
+    "nodemon": "^3.1.4"
+  }
+}
